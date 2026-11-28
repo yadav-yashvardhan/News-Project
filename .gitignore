@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite build output
+client/dist/
+
+# Environment files
+server/.env
+client/.env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
